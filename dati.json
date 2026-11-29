@@ -1,6 +1,6 @@
 {
   "versione": 2,
-  "aggiornato_il": "2026-11-28",
+  "aggiornato_il": "2026-11-29",
   "famiglia": {
     "adulti": 2,
     "ragazzi": [
@@ -27,14 +27,14 @@
   },
   "controllo": {
     "id": "ultimo",
-    "ultimo_controllo": "2026-11-28",
-    "prossimo_controllo": "2026-11-29",
+    "ultimo_controllo": "2026-11-29",
+    "prossimo_controllo": "2026-11-30",
     "soglia_europa": 50,
     "soglia_ny": 500,
     "club_sconto_tratta": 10,
     "club_soglia_tratta": 29.99,
     "cambio_usd_eur": 1.1172,
-    "nota": "Controllo di sabato 28 novembre 2026: Wizz Pink Friday scaduta ieri; nuova promo TAP Black Friday (Viaggiasenzanalira, 27/11); voli da Kayak.it (Ryanair Roma–Valencia del 28/11, altre pagine di ottobre); New York: pagina giugno servita in versione del 22/10, minimo invariato 346 €; luglio dalla pagina del 27/11; Likibu invariato salvo Tallinn; hotel Kayak aggiornato solo Tallinn (26/11).",
+    "nota": "Controllo di domenica 29 novembre 2026: nuova promo Ryanair 'inizio estate' da 39,99 € (Trasporti-Italia, 28/11, scade oggi); Vueling Black Friday all'ultimo giorno; voli da Kayak.it (pagine quasi tutte di ottobre; nuova Ryanair Fiumicino–Katowice 4–6 dic 38 € da pagina del 24/10); New York: pagine giugno e luglio servite in versione del 22/10, minimo invariato 346 €; Likibu invariato per Cracovia, Valencia e Tallinn; New York non riletto.",
     "giorni_scuola_ammessi": 1,
     "alert_promo": "tutte",
     "messaggi": "sempre",
@@ -194,7 +194,7 @@
       "ny": false,
       "prezzo_basso": 69,
       "prezzo_alto": 129,
-      "prezzo_fonte": "Nessuna tariffa letta per sab 5 – mar 8 dic. Pagina Kayak Roma-Fiumicino–Cracovia (versione dell'8/11, letta il 9/11): diretti ven 11 – dom 13 dic 69 € (diverse compagnie, l'unico diretto è Wizz) e Wizz gio 10 – dom 13 dic 74 €; 'prezzi standard 76–145 €', media 105 €; dicembre 129 € (pagina del 2/11). Club stimato −20 €. Riletta il 16/11 (pagina del 23/10): Wizz lun 7 – ven 11 dic 74 € e mar 8 – sab 12 dic 72 €, nessuna tariffa 5–8 dic. Il 20/11: Kayak ha servito di nuovo la pagina del 23/10, nessuna tariffa 5–8 dic; Wizz Roma–Budapest (19/11) gio 3 – sab 5 dic 86 €. Il 21/11: Kayak ha servito ancora la pagina del 23/10 (Wizz mar 8 – sab 12 dic 72 €, lun 7 – ven 11 dic 74 €), nessuna tariffa 5–8 dic. Il 22/11: pagina Kayak Roma-Fiumicino–Polonia (versione del 21/10) senza tariffe 5–8 dic per Cracovia. Il 23/11: Kayak ha servito ancora la pagina Cracovia del 23/10 e Polonia del 21/10, nessuna tariffa 5–8 dic. Il 25/11: Kayak ha servito ancora la pagina Cracovia del 23/10 e Polonia del 21/10, nessuna tariffa 5–8 dic (Wizz mar 8 – sab 12 dic 72 €, lun 7 – ven 11 dic 74 €). Il 26/11: Kayak ha servito ancora la pagina Cracovia del 23/10 e Polonia del 21/10, nessuna tariffa 5–8 dic; Wizz Italia–Cracovia (26/11) da Fiumicino solo fine novembre (110–120 €). Il 27/11: Kayak ha servito ancora la pagina Cracovia del 23/10, nessuna tariffa 5–8 dic. Il 28/11: Kayak ha servito ancora la pagina Cracovia del 23/10 (Wizz mar 8 – sab 12 dic 72 €, gio 17 – dom 20 dic 68 €), nessuna tariffa 5–8 dic.",
+      "prezzo_fonte": "Nessuna tariffa letta per sab 5 – mar 8 dic. Pagina Kayak Roma-Fiumicino–Cracovia (versione dell'8/11, letta il 9/11): diretti ven 11 – dom 13 dic 69 € (diverse compagnie, l'unico diretto è Wizz) e Wizz gio 10 – dom 13 dic 74 €; 'prezzi standard 76–145 €', media 105 €; dicembre 129 € (pagina del 2/11). Club stimato −20 €. Riletta il 16/11 (pagina del 23/10): Wizz lun 7 – ven 11 dic 74 € e mar 8 – sab 12 dic 72 €, nessuna tariffa 5–8 dic. Il 20/11: Kayak ha servito di nuovo la pagina del 23/10, nessuna tariffa 5–8 dic; Wizz Roma–Budapest (19/11) gio 3 – sab 5 dic 86 €. Il 21/11: Kayak ha servito ancora la pagina del 23/10 (Wizz mar 8 – sab 12 dic 72 €, lun 7 – ven 11 dic 74 €), nessuna tariffa 5–8 dic. Il 22/11: pagina Kayak Roma-Fiumicino–Polonia (versione del 21/10) senza tariffe 5–8 dic per Cracovia. Il 23/11: Kayak ha servito ancora la pagina Cracovia del 23/10 e Polonia del 21/10, nessuna tariffa 5–8 dic. Il 25/11: Kayak ha servito ancora la pagina Cracovia del 23/10 e Polonia del 21/10, nessuna tariffa 5–8 dic (Wizz mar 8 – sab 12 dic 72 €, lun 7 – ven 11 dic 74 €). Il 26/11: Kayak ha servito ancora la pagina Cracovia del 23/10 e Polonia del 21/10, nessuna tariffa 5–8 dic; Wizz Italia–Cracovia (26/11) da Fiumicino solo fine novembre (110–120 €). Il 27/11: Kayak ha servito ancora la pagina Cracovia del 23/10, nessuna tariffa 5–8 dic. Il 28/11: Kayak ha servito ancora la pagina Cracovia del 23/10 (Wizz mar 8 – sab 12 dic 72 €, gio 17 – dom 20 dic 68 €), nessuna tariffa 5–8 dic. Il 29/11: Kayak ha servito ancora la pagina Cracovia del 23/10 (Wizz mar 8 – sab 12 dic 72 €, lun 7 – ven 11 dic 74 €), nessuna tariffa 5–8 dic; pagina Roma–Polonia (24/10) Ryanair Fiumicino–Katowice ven 4 – dom 6 dic 38 €.",
       "affidabilita": "Media",
       "perche": "Il mercatino di Natale nella grande piazza del Mercato è tra i più belli d'Europa. A dicembre i prezzi salgono: meglio bloccare presto.",
       "ragazzi": "Miniera di sale di Wieliczka con gallerie e cappelle scolpite nel sale, il drago del Wawel che sputa fuoco, carrozze in piazza.",
@@ -310,7 +310,7 @@
       "ny": false,
       "prezzo_basso": 76,
       "prezzo_alto": 113,
-      "prezzo_fonte": "Nessuna tariffa A/R letta per sab 2 – mer 6 gen (ricontrollato il 9/11: la pagina Kayak Roma-Fiumicino–Valencia, versione del 5/11, mostra solo date di novembre e dicembre). Stessa pagina: 'gennaio è il mese più economico' con 76 € A/R, prezzi standard 82–157 €, media 113 €. Riletta il 16/11: ancora nessuna data di gennaio. Riletta il 20/11 (pagina del 25/10): ancora nessuna data di gennaio. Riletta il 21/11 (pagina del 25/10): ancora nessuna data di gennaio. Riletta il 22/11 (pagina del 25/10): ancora nessuna data di gennaio. Il 23/11: pagina Valencia (25/10) e pagina Spagna (19/11) senza date di gennaio per Valencia; nella stessa pagina Spagna Alicante sab 9 – dom 10 gen 41 € (Ryanair). Il 25/11: pagina Spagna (19/11) ancora senza date di gennaio per Valencia. Il 26/11: pagina Valencia (25/10) e pagina Spagna (23/11) senza date 2–6 gen; nella pagina Spagna Wizz dom 20 dic – ven 8 gen 56 € per Valencia. Il 27/11: pagina Valencia (25/10) ancora senza date 2–6 gen; Wizz Roma–Valencia (27/11) solo voli con scalo (5–6 gen 95–96 € sola andata). Il 28/11: pagina Valencia (25/10) ancora senza date 2–6 gen; pagina Ryanair Roma–Valencia (28/11) Ryanair dom 20 dic – lun 4 gen 72 € e dom 20 dic – gio 7 gen 68 €, nessuna tariffa 2–6 gen.",
+      "prezzo_fonte": "Nessuna tariffa A/R letta per sab 2 – mer 6 gen (ricontrollato il 9/11: la pagina Kayak Roma-Fiumicino–Valencia, versione del 5/11, mostra solo date di novembre e dicembre). Stessa pagina: 'gennaio è il mese più economico' con 76 € A/R, prezzi standard 82–157 €, media 113 €. Riletta il 16/11: ancora nessuna data di gennaio. Riletta il 20/11 (pagina del 25/10): ancora nessuna data di gennaio. Riletta il 21/11 (pagina del 25/10): ancora nessuna data di gennaio. Riletta il 22/11 (pagina del 25/10): ancora nessuna data di gennaio. Il 23/11: pagina Valencia (25/10) e pagina Spagna (19/11) senza date di gennaio per Valencia; nella stessa pagina Spagna Alicante sab 9 – dom 10 gen 41 € (Ryanair). Il 25/11: pagina Spagna (19/11) ancora senza date di gennaio per Valencia. Il 26/11: pagina Valencia (25/10) e pagina Spagna (23/11) senza date 2–6 gen; nella pagina Spagna Wizz dom 20 dic – ven 8 gen 56 € per Valencia. Il 27/11: pagina Valencia (25/10) ancora senza date 2–6 gen; Wizz Roma–Valencia (27/11) solo voli con scalo (5–6 gen 95–96 € sola andata). Il 28/11: pagina Valencia (25/10) ancora senza date 2–6 gen; pagina Ryanair Roma–Valencia (28/11) Ryanair dom 20 dic – lun 4 gen 72 € e dom 20 dic – gio 7 gen 68 €, nessuna tariffa 2–6 gen. Il 29/11: pagina Wizz Roma–Valencia (27/11) senza A/R datate; nessuna tariffa 2–6 gen.",
       "affidabilita": "Bassa",
       "perche": "Gennaio è il mese più economico per Valencia, il clima è mite e il 5 gennaio sfilano i Re Magi.",
       "ragazzi": "Oceanogràfic, il più grande acquario d'Europa; Città delle Arti e delle Scienze; parco Gulliver nel vecchio letto del Turia; la Cabalgata de Reyes con le caramelle.",
@@ -443,7 +443,7 @@
       "ny": false,
       "prezzo_basso": 64,
       "prezzo_alto": 74,
-      "prezzo_fonte": "Nessuna tariffa letta per mer 3 – ven 5 feb esatti. Kayak.it, pagina Roma-Fiumicino–Tallinn (versione del 20/10, letta il 13/11): Wizz diretto mer 3 – mer 10 feb 64 € e mer 3 – lun 8 feb 74 € A/R; prezzo tipico 152–269 € (media 205 €, diretti 162 €). Club stimato −20 €. Riferimento Avoloavolers: sola andata mer 3 feb 35,99 €. La pagina indica febbraio come mese più caro (409 €): dato incoerente. Il 28/11: Kayak ha servito ancora la pagina Roma-Fiumicino–Tallinn del 20/10 (Wizz mer 3 – mer 10 feb 64 €, mer 3 – lun 8 feb 74 €); pagina Roma–Tallinn (26/10): Wizz mer 20 – lun 25 gen 63 €.",
+      "prezzo_fonte": "Nessuna tariffa letta per mer 3 – ven 5 feb esatti. Kayak.it, pagina Roma-Fiumicino–Tallinn (versione del 20/10, letta il 13/11): Wizz diretto mer 3 – mer 10 feb 64 € e mer 3 – lun 8 feb 74 € A/R; prezzo tipico 152–269 € (media 205 €, diretti 162 €). Club stimato −20 €. Riferimento Avoloavolers: sola andata mer 3 feb 35,99 €. La pagina indica febbraio come mese più caro (409 €): dato incoerente. Il 28/11: Kayak ha servito ancora la pagina Roma-Fiumicino–Tallinn del 20/10 (Wizz mer 3 – mer 10 feb 64 €, mer 3 – lun 8 feb 74 €); pagina Roma–Tallinn (26/10): Wizz mer 20 – lun 25 gen 63 €. Il 29/11: Kayak ha servito ancora la pagina del 20/10 (Wizz mer 3 – mer 10 feb 64 €, mer 3 – lun 8 feb 74 €), nessuna tariffa per il 3–5 feb.",
       "affidabilita": "Bassa",
       "perche": "Luca vuole vedere Tallinn a febbraio (Danzica l'ha già vista).",
       "ragazzi": "Città vecchia medievale con mura e torri, museo marittimo Lennusadam con sottomarino e idrovolanti, centro scientifico Energia Avastuskeskus, pattinaggio in piazza del Municipio.",
@@ -1742,8 +1742,8 @@
         "valuta_fonte": "USD",
         "fonte": "Likibu (case vacanza e Airbnb, media a notte)",
         "link": "https://www.likibu.com/us/accommodation/krakow-cracow",
-        "rilevato": "2026-11-28",
-        "nota": "Likibu riletto il 28/11: 132 $ a notte, weekend 287 $; invariato, convertito con il cambio BdI del 30/10 (USD 1,1172)."
+        "rilevato": "2026-11-29",
+        "nota": "Likibu riletto il 29/11: 132 $ a notte, weekend 287 $; invariato rispetto al 28/11."
       },
       "hotel": {
         "categoria": "hotel per famiglie",
@@ -1810,8 +1810,8 @@
         "valuta_fonte": "USD",
         "fonte": "Likibu (case vacanza e Airbnb, media a notte)",
         "link": "https://www.likibu.com/us/accommodation/valencia",
-        "rilevato": "2026-11-28",
-        "nota": "Likibu riletto il 28/11: 232 $ a notte, weekend 559 $; invariato, convertito con il cambio BdI del 30/10 (USD 1,1172)."
+        "rilevato": "2026-11-29",
+        "nota": "Likibu riletto il 29/11: 232 $ a notte, weekend 559 $; invariato rispetto al 28/11."
       },
       "hotel": {
         "categoria": "hotel per famiglie",
@@ -2251,8 +2251,8 @@
         "valuta_fonte": "USD",
         "fonte": "Likibu (case vacanza e Airbnb, media a notte)",
         "link": "https://www.likibu.com/us/accommodation/tallinn",
-        "rilevato": "2026-11-28",
-        "nota": "Likibu riletto il 28/11: 115 $ a notte, weekend 295 $ (prima 114 $), convertito con il cambio BdI del 30/10 (USD 1,1172)."
+        "rilevato": "2026-11-29",
+        "nota": "Likibu riletto il 29/11: 115 $ a notte, weekend 295 $; invariato rispetto al 28/11."
       },
       "hotel": {
         "categoria": "hotel con piscina",
@@ -2264,7 +2264,7 @@
         "affidabilita": "Bassa",
         "nota": "EUR, pagina tematica \"piscina\" del 26/11: dom–gio 118 €, ven–sab 151 € (prima 106 €/108 €, 13/11); gennaio il mese più economico (−44%), maggio il più caro (+94%). Non c'è una pagina generale degli hotel.",
         "fonte": "Kayak.it, media delle ultime 2 settimane",
-        "rilevato": "2026-11-28"
+        "rilevato": "2026-11-29"
       }
     },
     {
@@ -3918,9 +3918,49 @@
       "appartamento_media_notte": 363,
       "hotel_settimana": 355,
       "hotel_weekend": 377
+    },
+    {
+      "data": "2026-11-29",
+      "citta_id": "cracovia",
+      "appartamento_media_notte": 118,
+      "hotel_settimana": 95,
+      "hotel_weekend": 132
+    },
+    {
+      "data": "2026-11-29",
+      "citta_id": "valencia",
+      "appartamento_media_notte": 208,
+      "hotel_settimana": 183,
+      "hotel_weekend": 190
+    },
+    {
+      "data": "2026-11-29",
+      "citta_id": "tallinn",
+      "appartamento_media_notte": 103,
+      "hotel_settimana": 118,
+      "hotel_weekend": 151
     }
   ],
   "occasioni": [
+    {
+      "id": "ktw-1204-ryanair",
+      "meta": "Katowice",
+      "iata": "KTW",
+      "andata": "2026-12-04",
+      "ritorno": "2026-12-06",
+      "date_testo": "ven 4 – dom 6 dic",
+      "compagnia": "Ryanair",
+      "wizz": false,
+      "prezzo_pp": 38,
+      "prezzo_effettivo": 38,
+      "tot4": 152,
+      "giorni_scuola_persi": 1,
+      "nota": "Ryanair diretto da Fiumicino all'inizio del ponte dell'Immacolata (si perde ven 4); Katowice è a circa un'ora da Cracovia: mercatini e miniera di Wieliczka raggiungibili. Prezzo da una pagina Kayak del 24/10: da riverificare.",
+      "rilevato": "2026-11-29",
+      "fonte": "Kayak.it, pagina Roma–Polonia (versione del 24/10, letta il 29/11)",
+      "link_fonte": "https://www.kayak.it/voli/Roma-ROM/Polonia-PL0",
+      "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/ktw/261204/261206/?adultsv2=2&childrenv2=9%7C12&rtn=1"
+    },
     {
       "id": "alc-0109-ryanair",
       "meta": "Alicante",
@@ -3935,7 +3975,7 @@
       "tot4": 148,
       "giorni_scuola_persi": 1,
       "nota": "Ryanair diretto nel primo weekend dopo l'Epifania; si perde solo lunedì 11. Mare e castello di Santa Bárbara.",
-      "rilevato": "2026-11-28",
+      "rilevato": "2026-11-29",
       "fonte": "Kayak.it, pagina Roma-Fiumicino–Spagna (versione del 23/11, letta il 26/11)",
       "link_fonte": "https://www.kayak.it/voli/Roma-Fiumicino-FCO/Spagna-ES0",
       "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/alc/270109/270111/?adultsv2=2&childrenv2=9%7C12&rtn=1"
@@ -3954,7 +3994,7 @@
       "tot4": 164,
       "giorni_scuola_persi": 0,
       "nota": "Wizz diretto in piene vacanze di Natale, nessun giorno di scuola; sotto 29,99 € a tratta niente Club. Pagina del 15/10: da riverificare.",
-      "rilevato": "2026-11-28",
+      "rilevato": "2026-11-29",
       "fonte": "Kayak.it, pagina Roma–Malta (versione del 15/10, letta il 26/11)",
       "link_fonte": "https://www.kayak.it/voli/Roma-ROM/Malta-MT0",
       "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/mla/261225/270101/?adultsv2=2&childrenv2=9%7C12&rtn=1"
@@ -3973,7 +4013,7 @@
       "tot4": 176,
       "giorni_scuola_persi": 1,
       "nota": "Weekend lungo con Wizz diretto, si perde venerdì 22. Sotto 29,99 € a tratta niente Club.",
-      "rilevato": "2026-11-28",
+      "rilevato": "2026-11-29",
       "fonte": "Kayak.it, pagina Roma-Fiumicino–Bratislava (versione del 20/10, letta il 26/11)",
       "link_fonte": "https://www.kayak.it/voli/Roma-Fiumicino-FCO/Bratislava-M-R-Stefanik-BTS",
       "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/bts/270122/270124/?adultsv2=2&childrenv2=9%7C12&rtn=1"
@@ -3992,7 +4032,7 @@
       "tot4": 180,
       "giorni_scuola_persi": 1,
       "nota": "Wizz diretto, si perde solo venerdì 8; Vienna a un'ora di bus. Sotto 29,99 € a tratta niente Club.",
-      "rilevato": "2026-11-28",
+      "rilevato": "2026-11-29",
       "fonte": "Kayak.it, pagina Roma-Fiumicino–Bratislava (versione del 20/10, letta il 26/11)",
       "link_fonte": "https://www.kayak.it/voli/Roma-Fiumicino-FCO/Bratislava-M-R-Stefanik-BTS",
       "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/bts/270108/270110/?adultsv2=2&childrenv2=9%7C12&rtn=1"
@@ -4011,7 +4051,7 @@
       "tot4": 196,
       "giorni_scuola_persi": 0,
       "nota": "Wizz diretto sab–dom senza perdere scuola (andata 21:30, ritorno 06:05); Club stimato −20 €: se una tratta costa meno di 29,99 € lo sconto vale solo sull'altra (59 €). Pagina Kayak del 21/10: da verificare su wizzair.com, che oggi ha anche la Pink Friday.",
-      "rilevato": "2026-11-28",
+      "rilevato": "2026-11-29",
       "fonte": "Kayak.it, pagina Roma–Budapest (versione del 21/10, letta il 27/11)",
       "link_fonte": "https://www.kayak.it/voli/Roma-ROM/Budapest-Ferenc-Liszt-Intl-BUD",
       "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/bud/261212/261213/?adultsv2=2&childrenv2=9%7C12&rtn=1"
@@ -4030,7 +4070,7 @@
       "tot4": 224,
       "giorni_scuola_persi": 1,
       "nota": "Vueling diretto (andata 12:35, ritorno 20:25); si perde lunedì 14. Sagrada Família, Acquario e CosmoCaixa; Vueling ha il Black Friday fino al 29/11–1/12.",
-      "rilevato": "2026-11-28",
+      "rilevato": "2026-11-29",
       "fonte": "Kayak.it, pagina Roma–Europa (versione del 14/10, letta il 27/11)",
       "link_fonte": "https://www.kayak.it/voli/Roma-ROM/Europa-EU0",
       "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/bcn/261212/261214/?adultsv2=2&childrenv2=9%7C12&rtn=1"
@@ -4049,7 +4089,7 @@
       "tot4": 232,
       "giorni_scuola_persi": 1,
       "nota": "Wizz diretto nello stesso weekend di Sofia (si perde venerdì 12); musei gratuiti. Club stimato −20 €. Serve l'ETA.",
-      "rilevato": "2026-11-28",
+      "rilevato": "2026-11-29",
       "fonte": "Kayak.it, pagina Roma–Regno Unito (versione del 26/11)",
       "link_fonte": "https://www.kayak.it/voli/Roma-ROM/Regno-Unito-GB0",
       "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/ltn/270212/270214/?adultsv2=2&childrenv2=9%7C12&rtn=1"
@@ -4068,7 +4108,7 @@
       "tot4": 232,
       "giorni_scuola_persi": 1,
       "nota": "Ryanair diretto, weekend di febbraio: si perde solo venerdì 5. Oceanogràfic e Città delle Scienze, circa 16 °C.",
-      "rilevato": "2026-11-28",
+      "rilevato": "2026-11-29",
       "fonte": "Kayak.it, pagina Ryanair Roma–Valencia (versione del 28/11)",
       "link_fonte": "https://www.kayak.it/voli/Ryanair-Roma-ROM/Aeroporto-di-Valencia-VLC.b.FR.ksp",
       "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/vlc/270205/270207/?adultsv2=2&childrenv2=9%7C12&rtn=1"
@@ -4087,48 +4127,10 @@
       "tot4": 236,
       "giorni_scuola_persi": 1,
       "nota": "Ryanair diretto a fine febbraio: si perde solo venerdì 26. Clima mite, Bioparc e parco Gulliver.",
-      "rilevato": "2026-11-28",
+      "rilevato": "2026-11-29",
       "fonte": "Kayak.it, pagina Ryanair Roma–Valencia (versione del 28/11)",
       "link_fonte": "https://www.kayak.it/voli/Ryanair-Roma-ROM/Aeroporto-di-Valencia-VLC.b.FR.ksp",
       "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/vlc/270226/270228/?adultsv2=2&childrenv2=9%7C12&rtn=1"
-    },
-    {
-      "id": "pmo-1212-ryanair",
-      "meta": "Palermo",
-      "iata": "PMO",
-      "andata": "2026-12-12",
-      "ritorno": "2026-12-18",
-      "date_testo": "sab 12 – ven 18 dic",
-      "compagnia": "Ryanair",
-      "wizz": false,
-      "prezzo_pp": 38,
-      "prezzo_effettivo": 38,
-      "tot4": 152,
-      "giorni_scuola_persi": 5,
-      "nota": "Ryanair diretto, volo nazionale (niente Club); si perde un'intera settimana di scuola: utile solo come riferimento di prezzo.",
-      "rilevato": "2026-11-28",
-      "fonte": "Kayak.it, pagina Roma-Fiumicino–Europa (versione del 20/10, letta il 27/11)",
-      "link_fonte": "https://www.kayak.it/voli/Roma-Fiumicino-FCO/Europa-EU0",
-      "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/pmo/261212/261218/?adultsv2=2&childrenv2=9%7C12&rtn=1"
-    },
-    {
-      "id": "bts-0107-wizz",
-      "meta": "Bratislava",
-      "iata": "BTS",
-      "andata": "2027-01-07",
-      "ritorno": "2027-01-09",
-      "date_testo": "gio 7 – sab 9 gen",
-      "compagnia": "Wizz Air",
-      "wizz": true,
-      "prezzo_pp": 41,
-      "prezzo_effettivo": 41,
-      "tot4": 164,
-      "giorni_scuola_persi": 2,
-      "nota": "Il più economico per Bratislava, subito dopo l'Epifania (si perdono gio 7 e ven 8).",
-      "rilevato": "2026-11-28",
-      "fonte": "Kayak.it, pagina Roma-Fiumicino–Bratislava (versione del 20/10, letta il 26/11)",
-      "link_fonte": "https://www.kayak.it/voli/Roma-Fiumicino-FCO/Bratislava-M-R-Stefanik-BTS",
-      "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/bts/270107/270109/?adultsv2=2&childrenv2=9%7C12&rtn=1"
     },
     {
       "id": "bhx-1211-ryanair",
@@ -4144,7 +4146,7 @@
       "tot4": 164,
       "giorni_scuola_persi": 2,
       "nota": "Ryanair diretto (era 35 € il 23/11); si perdono ven 11 e lun 14. Serve passaporto o ETA.",
-      "rilevato": "2026-11-28",
+      "rilevato": "2026-11-29",
       "fonte": "Kayak.it, pagina Roma–Regno Unito (versione del 26/11)",
       "link_fonte": "https://www.kayak.it/voli/Roma-ROM/Regno-Unito-GB0",
       "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/bhx/261211/261214/?adultsv2=2&childrenv2=9%7C12&rtn=1"
@@ -4163,7 +4165,7 @@
       "tot4": 192,
       "giorni_scuola_persi": 2,
       "nota": "Wizz diretto (andata 05:30, ritorno 08:25), ultimo weekend prima di Natale con mercatino in piazza; Club stimato.",
-      "rilevato": "2026-11-28",
+      "rilevato": "2026-11-29",
       "fonte": "Kayak.it, pagina Roma-Fiumicino–Cracovia (versione del 23/10, letta il 27/11)",
       "link_fonte": "https://www.kayak.it/voli/Roma-Fiumicino-FCO/Cracovia-Aeroporto-Internazionale-di-Cracovia-Balice-Giovanni-Paolo-II-KRK",
       "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/krk/261217/261220/?adultsv2=2&childrenv2=9%7C12&rtn=1"
@@ -4182,7 +4184,7 @@
       "tot4": 196,
       "giorni_scuola_persi": 2,
       "nota": "Wizz diretto gio–dom (andata 21:30, ritorno 06:05); Club stimato. Mercatini di Natale e terme.",
-      "rilevato": "2026-11-28",
+      "rilevato": "2026-11-29",
       "fonte": "Kayak.it, pagina Roma–Budapest (versione del 21/10, letta il 27/11)",
       "link_fonte": "https://www.kayak.it/voli/Roma-ROM/Budapest-Ferenc-Liszt-Intl-BUD",
       "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/bud/261210/261213/?adultsv2=2&childrenv2=9%7C12&rtn=1"
@@ -4201,13 +4203,48 @@
       "tot4": 228,
       "giorni_scuola_persi": 2,
       "nota": "Ryanair diretto prima di Natale: si perdono giovedì 17 e venerdì 18.",
-      "rilevato": "2026-11-28",
+      "rilevato": "2026-11-29",
       "fonte": "Kayak.it, pagina Ryanair Roma–Valencia (versione del 28/11)",
       "link_fonte": "https://www.kayak.it/voli/Ryanair-Roma-ROM/Aeroporto-di-Valencia-VLC.b.FR.ksp",
       "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/vlc/261217/261220/?adultsv2=2&childrenv2=9%7C12&rtn=1"
+    },
+    {
+      "id": "krk-0107-wizz",
+      "meta": "Cracovia",
+      "iata": "KRK",
+      "andata": "2027-01-07",
+      "ritorno": "2027-01-10",
+      "date_testo": "gio 7 – dom 10 gen",
+      "compagnia": "Wizz Air",
+      "wizz": true,
+      "prezzo_pp": 70,
+      "prezzo_effettivo": 50,
+      "tot4": 200,
+      "giorni_scuola_persi": 2,
+      "nota": "Wizz diretto subito dopo l'Epifania (si perdono gio 7 e ven 8); Club stimato −20 €. Miniera di sale e Wawel.",
+      "rilevato": "2026-11-29",
+      "fonte": "Kayak.it, pagina Roma-Fiumicino–Cracovia (versione del 23/10, letta il 29/11)",
+      "link_fonte": "https://www.kayak.it/voli/Roma-Fiumicino-FCO/Cracovia-Aeroporto-Internazionale-di-Cracovia-Balice-Giovanni-Paolo-II-KRK",
+      "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/krk/270107/270110/?adultsv2=2&childrenv2=9%7C12&rtn=1"
     }
   ],
   "promo": [
+    {
+      "id": "ryanair-inizioestate29nov",
+      "compagnia": "Ryanair",
+      "titolo": "Cyber Week 'inizio estate': voli da 39,99 € per aprile–giugno 2027",
+      "prenota_entro": "2026-11-29",
+      "prenota_entro_testo": "dom 29 nov 2026 (ora non indicata)",
+      "viaggio_dal": "2027-04-01",
+      "viaggio_al": "2027-06-30",
+      "viaggio_testo": "1 apr – 30 giu 2027",
+      "stato": "Attiva",
+      "codice": "",
+      "nota_famiglia": "Scade oggi: copre i weekend di primavera, il ponte del 2 giugno e l'inizio delle vacanze estive (dal 9 giugno), non Pasqua (25–30 mar); tariffe 'a partire da' 39,99 € soggette a disponibilità, nessuna rotta da Roma citata: da verificare su ryanair.com per Fiumicino. Non riguarda il Club Wizz né New York.",
+      "fonte": "Trasporti-Italia, 28 novembre 2026",
+      "link": "https://www.trasporti-italia.com/aereo/ryanair-black-friday-voli-estate-scontati-con-cyber-week/1583027/",
+      "rilevato": "2026-11-29"
+    },
     {
       "id": "tap-blackfriday1dic",
       "compagnia": "TAP Air Portugal",
@@ -4283,7 +4320,7 @@
       "viaggio_testo": "partenze 26 dic 2026 – 27 mar 2027 (con il Travel Tuesday del 1° dic fino al 27 set 2027)",
       "stato": "Attiva",
       "codice": "",
-      "nota_famiglia": "Copre la fine delle vacanze di Natale, i weekend di gennaio–febbraio e l'inizio delle vacanze di Pasqua (25–27 mar); da Fiumicino l'articolo cita solo Ginevra. Non riguarda il Club Wizz né New York; ogni giorno cambiano le offerte, solo su easyJet.com e app. Il 25/11 The Wom (24/11): offerta del giorno 'Mete al caldo fino al 20%' prenotabile fino alle 8:59 di oggi (viaggi 9 dic 2026 – 26 set 2027, nessuna partenza da Roma citata); attive anche 'Spagna a meno di 27 €' e 'città europee da 30 €' sola andata, viaggi 15 dic – 15 apr.",
+      "nota_famiglia": "Copre la fine delle vacanze di Natale, i weekend di gennaio–febbraio e l'inizio delle vacanze di Pasqua (25–27 mar); da Fiumicino l'articolo cita solo Ginevra. Non riguarda il Club Wizz né New York; ogni giorno cambiano le offerte, solo su easyJet.com e app. Il 25/11 The Wom (24/11): offerta del giorno 'Mete al caldo fino al 20%' prenotabile fino alle 8:59 di oggi (viaggi 9 dic 2026 – 26 set 2027, nessuna partenza da Roma citata); attive anche 'Spagna a meno di 27 €' e 'città europee da 30 €' sola andata, viaggi 15 dic – 15 apr. Il 29/11 Viaggiasenzanalira (27/11): Travel Tuesday del 1° dicembre ancora solo 'prevista', non annunciata ufficialmente.",
       "fonte": "Quotidiano Motori, 23 novembre 2026",
       "link": "https://www.quotidianomotori.com/volo/easyjet-black-friday-offerte-voli/",
       "rilevato": "2026-11-23"
@@ -4395,7 +4432,7 @@
       "viaggio_testo": "esempi di date dal 6 nov al 31 dic 2026",
       "stato": "Attiva",
       "codice": "",
-      "nota_famiglia": "Al 16/11 (pagina ancora del 9/11) PiratinViaggio (pagina aggiornata il 9/11) elenca da Roma, sola andata e senza scadenza: Tirana 21/11 33 € (da Fiumicino), Valencia 1/12 24 €, Madrid 1/12 29 €, Barcellona 2/12 29 €, Tenerife 2/12 41 €, Varna 9/12 26 €, Yerevan 9/12 41 €, Alicante 11/12 24 €, Londra Luton 16/12 38 €, Praga 22/12 33 €, Baku 7/12 58 €. Solo Praga cade nelle vacanze di Natale; sotto 29,99 € a tratta il Club non si applica. Non riguarda New York. Prezzi validi alla pubblicazione.",
+      "nota_famiglia": "Al 16/11 (pagina ancora del 9/11) PiratinViaggio (pagina aggiornata il 9/11) elenca da Roma, sola andata e senza scadenza: Tirana 21/11 33 € (da Fiumicino), Valencia 1/12 24 €, Madrid 1/12 29 €, Barcellona 2/12 29 €, Tenerife 2/12 41 €, Varna 9/12 26 €, Yerevan 9/12 41 €, Alicante 11/12 24 €, Londra Luton 16/12 38 €, Praga 22/12 33 €, Baku 7/12 58 €. Solo Praga cade nelle vacanze di Natale; sotto 29,99 € a tratta il Club non si applica. Non riguarda New York. Prezzi validi alla pubblicazione. Il 29/11 PiratinViaggio (promo 'voli da 12 €', pagina del 17/11 aggiornata il 26/11) elenca da Roma, sola andata: Valencia 1/12 25 €, Madrid 1/12 33 €, Tenerife 2/12 47 €, Varna 9/12 34 €, Barcellona 12/12 33 €, Praga 22/12 37 €, Londra 12/1 35 €, Baku 15/1 57 €, Alicante 16/1 27 €, Yerevan 22/1 43 €; nessuna scadenza indicata.",
       "fonte": "Piratinviaggio, pagina aggiornata il 9 novembre 2026",
       "link": "https://www.piratinviaggio.it/voli/promo-wizz-air",
       "rilevato": "2026-10-29"
@@ -4411,7 +4448,7 @@
       "viaggio_testo": "14 dic 2026 – 30 set 2027",
       "stato": "Attiva",
       "codice": "",
-      "nota_famiglia": "Copre le vacanze di Natale (dal 23 dic), febbraio, Pasqua e l'estate 2027; nessuna rotta da Roma citata: da verificare su vueling.com per Fiumicino (es. Barcellona, oggi 56–57 € A/R a Natale). Non riguarda il Club Wizz né New York. Notizia di Volo-in-ritardo (23/11) e Viaggialo (24/11): pagina Vueling non letta. Il 27/11 Sky TG24 (23/11) indica la fine al 1° dicembre, SiViaggia al 29 novembre: verifica.",
+      "nota_famiglia": "Copre le vacanze di Natale (dal 23 dic), febbraio, Pasqua e l'estate 2027; nessuna rotta da Roma citata: da verificare su vueling.com per Fiumicino (es. Barcellona, oggi 56–57 € A/R a Natale). Non riguarda il Club Wizz né New York. Notizia di Volo-in-ritardo (23/11) e Viaggialo (24/11): pagina Vueling non letta. Il 27/11 Sky TG24 (23/11) indica la fine al 1° dicembre, SiViaggia al 29 novembre: verifica. Il 29/11 Viaggiasenzanalira (27/11) conferma la scadenza al 29 novembre: oggi è l'ultimo giorno.",
       "fonte": "Volo-in-ritardo.it, 23 novembre 2026 (anche Viaggialo, 24 novembre)",
       "link": "https://www.volo-in-ritardo.it/blog/2026/11/23/black-friday-2026-voli",
       "rilevato": "2026-11-02"
@@ -4439,7 +4476,7 @@
       "semaforo": "verde",
       "semaforo_emoji": "🟢",
       "semaforo_testo": "Prenota ora",
-      "motivo": "Il minimo resta 346 € a persona con Aer Lingus (10–17 giu, via Dublino), sotto la soglia di 500 €: per 4 persone circa 1.384 €. Oggi Kayak ha servito una pagina di giugno vecchia (22/10) e luglio è invariato (da Fiumicino ITA diretto 14–28 lug 696 €): verifica giugno su aerlingus.com.",
+      "motivo": "Il minimo resta 346 € a persona con Aer Lingus (10–17 giu, via Dublino), sotto la soglia di 500 €: per 4 persone circa 1.384 €. Oggi Kayak ha servito le pagine di giugno e luglio del 22/10 (da Fiumicino BA diretto 10–17 giu 641 €, Iberia via Madrid 8–15 lug 493 €): verifica giugno su aerlingus.com.",
       "min_giu_lug_pp": 346,
       "min_giu_lug_testo": "346 € A/R a persona con Aer Lingus, gio 10 – gio 17 giu 2027, Fiumicino–Newark con scalo a Dublino (Kayak, pagina giugno 2027 versione del 23/11, riletta il 27/11, 1 adulto). Stessa pagina: Aer Lingus 4–11 giu 349 €, 10–16 giu 416 €, 11–20 giu 419 €; SAS 1–15 giu 436 €; Finnair diretto 3–10 giu 597 €; ITA diretto 1–8 giu 606 €. Luglio (pagina nuova del 27/11): da Fiumicino solo ITA diretto mer 14 – mer 28 lug 696 €; media luglio 717 €.",
       "riferimento_luglio_pp": 673,
@@ -4463,7 +4500,7 @@
       "regola_semaforo": "Verde: trovato un A/R a persona sotto la soglia per giugno–luglio, oppure siamo tra gennaio e marzo con un prezzo sotto la mediana di luglio. Giallo: tariffe non ancora visibili o finestra non ancora aperta. Rosso: da aprile in poi sopra 700 €: prenota comunque, i prezzi tendono a salire.",
       "documenti_testo": "Servono passaporto ed ESTA per tutti e 4, ragazzi compresi: fai l'ESTA sul sito ufficiale con qualche settimana di anticipo.",
       "partenza_target": "2027-06-10",
-      "ultimo_controllo": "2026-11-28",
+      "ultimo_controllo": "2026-11-29",
       "link_fonte": "https://www.kayak.it/voli/Italia-IT0/New-York-NYC.giugno.M06.ksp",
       "link_gflights": "https://www.google.com/travel/flights?hl=it&curr=EUR&q=Flights%20from%20FCO%20to%20NYC%20on%202027-06-10%20through%202027-06-24",
       "link_skyscanner": "https://www.skyscanner.it/trasporti/voli/fco/nyca/270610/270624/?adultsv2=2&childrenv2=9%7C12&rtn=1"
@@ -5143,6 +5180,19 @@
   ],
   "link_pagina": "https://claude.ai/artifact/DssKEtpSRWvVJ6xKu8WorE",
   "mete_in_calo": [
+    {
+      "meta": "Katowice",
+      "iata": "KTW",
+      "bandiera": "🇵🇱",
+      "date_testo": "ven 4 – dom 6 dic",
+      "finestra": "Ponte dell'Immacolata · sab 5 – mar 8 dic",
+      "prezzo_pp": 38,
+      "prezzo_prima": 49,
+      "rispetto_a": "v-2026-12",
+      "motivo": "Ryanair diretto sullo stesso ponte: 11 € a persona meno di Cracovia (−22%), a un'ora di treno da Cracovia; si perde ven 4 (pagina Kayak del 24/10, da riverificare).",
+      "link": "https://www.kayak.it/voli/Roma-ROM/Polonia-PL0",
+      "rilevato": "2026-11-29"
+    },
     {
       "meta": "Malta",
       "iata": "MLA",
